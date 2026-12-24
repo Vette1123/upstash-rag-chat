@@ -1,4 +1,6 @@
-# Sadge Template
+# Upstash RAG Chat
+
+A retrieval-augmented chat app built with Next.js, Upstash RAG Chat and the Vercel AI SDK.
 
 ## Introduction
 
@@ -30,3 +32,7 @@ The easiest way to create a new project based on this template is by using `crea
 ```bash
 npx create-next-app -e https://github.com/Vette1123/next-js-starter-template --use-pnpm
 ```
+
+---
+
+Built by [Mohamed Gado](https://www.mohamedgado.com).
